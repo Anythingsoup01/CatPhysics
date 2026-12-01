@@ -1,0 +1,16 @@
+[submodule "Box2D/vendor/box2d"]
+	path = Box2D/vendor/box2d
+	url = https://github.com/erincatto/box2d
+	shallow = true
+[submodule "Jolt/vendor/JoltPhysics"]
+	path = Jolt/vendor/JoltPhysics
+	url = https://github.com/jrouwe/JoltPhysics
+	shallow = true
+[submodule "Bullet/vendor/bullet3"]
+	path = Bullet/vendor/bullet3
+	url = https://github.com/bulletphysics/bullet3
+	shallow = true
+[submodule "PhysX/vendor/PhysX"]
+	path = PhysX/vendor/PhysX
+	url = https://github.com/NVIDIA-Omniverse/PhysX
+	shallow = true
