@@ -3,7 +3,7 @@
 // Havok's SDK is licensed and versions differ (hkpWorld in older SDKs, hknpWorld in newer ones),
 // so this backend is a skeleton: each World method notes the Havok call it maps to. Until they're
 // filled in against your SDK, CreateWorld says so and returns no world, and CatEngine runs 3D on
-// another engine (with a warning). Every other backend (Jolt, PhysX, Bullet) is a complete example.
+// another engine (with a warning). Every other backend (Jolt, Bullet) is a complete example.
 #include <CatPhysics/PhysicsAPI.h>
 
 #include <cstdio>

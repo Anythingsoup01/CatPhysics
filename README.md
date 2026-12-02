@@ -9,7 +9,6 @@ runs: every body's state is read out of the old world and built again in the new
 | `Box2D` | 2D | Box2D v3.2 | `Box2D/vendor/box2d` (submodule) |
 | `Jolt` | 3D | Jolt Physics v5.7 | `Jolt/vendor/JoltPhysics` (submodule) |
 | `Bullet` | 3D | Bullet Physics 3.25 | `Bullet/vendor/bullet3` (submodule) |
-| `PhysX` | 3D | NVIDIA PhysX 5.9.1 (CPU) | `PhysX/vendor/PhysX` (submodule) |
 | `Havok` | 3D | Havok Physics | your licensed SDK: `-DHAVOK_SDK_DIR=...` (a skeleton to fill in) |
 
 ## The interface

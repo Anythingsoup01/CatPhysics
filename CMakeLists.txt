@@ -26,10 +26,6 @@ option(CATPHYSICS_BUILD_Bullet "Build the Bullet (3D) backend" ON)
 if(CATPHYSICS_BUILD_Bullet)
   add_subdirectory(Bullet)
 endif()
-option(CATPHYSICS_BUILD_PhysX "Build the PhysX (3D) backend" ON)
-if(CATPHYSICS_BUILD_PhysX)
-  add_subdirectory(PhysX)
-endif()
 add_subdirectory(Havok) # (only with HAVOK_SDK_DIR: a licensed SDK)
 
 # CatPhysicsTest <backend.so>: the same checks for every backend.
