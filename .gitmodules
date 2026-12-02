@@ -10,7 +10,3 @@
 	path = Bullet/vendor/bullet3
 	url = https://github.com/bulletphysics/bullet3
 	shallow = true
-[submodule "PhysX/vendor/PhysX"]
-	path = PhysX/vendor/PhysX
-	url = https://github.com/NVIDIA-Omniverse/PhysX
-	shallow = true
