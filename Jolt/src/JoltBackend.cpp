@@ -198,7 +198,8 @@ public:
     settings.mAngularDamping = desc.AngularDamping;
     settings.mGravityFactor = desc.GravityScale;
     settings.mMotionQuality = desc.Bullet ? JPH::EMotionQuality::LinearCast : JPH::EMotionQuality::Discrete;
-    settings.mAllowDynamicOrKinematic = true; // (SetBodyType may make a static body move)
+    // (SetBodyType may make a static body move; never a triangle mesh, which has no mass to move with)
+    settings.mAllowDynamicOrKinematic = !shape->MustBeStatic();
     settings.mIsSensor = sensor;
     settings.mUserData = desc.UserData;
     settings.mCollisionGroup = JPH::CollisionGroup(m_LayerFilter, desc.Layer & 31, desc.LayerMask);
@@ -271,6 +272,8 @@ public:
     if (!m_Bodies.contains(id))
       return;
     JPH::BodyInterface &bodies = m_System.GetBodyInterface();
+    if (type != BodyType::Static && bodies.GetShape(Load(id))->MustBeStatic())
+      return; // (a triangle mesh only holds still; the engine rebuilds a moving one with its hull)
     bodies.SetMotionType(Load(id), MotionOf(type), JPH::EActivation::Activate);
     bodies.SetObjectLayer(Load(id), type == BodyType::Static ? Layers::kStatic : Layers::kMoving);
   }
